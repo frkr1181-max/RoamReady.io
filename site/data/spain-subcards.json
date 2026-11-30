@@ -5,7 +5,7 @@
   "cards": [
     {
       "id": "entry",
-      "title": "entry",
+      "title": "Entry & documents",
       "subcards": [
         {
           "id": "visas",
@@ -49,7 +49,7 @@
     },
     {
       "id": "money",
-      "title": "money",
+      "title": "Money & payments",
       "subcards": [
         {
           "id": "currency",
@@ -82,7 +82,7 @@
     },
     {
       "id": "phones",
-      "title": "phones",
+      "title": "Phones & tech",
       "subcards": [
         {
           "id": "esim",
@@ -115,7 +115,7 @@
     },
     {
       "id": "health",
-      "title": "health",
+      "title": "Health",
       "subcards": [
         {
           "id": "insurance",
@@ -158,11 +158,11 @@
     },
     {
       "id": "there",
-      "title": "there",
+      "title": "Getting there",
       "subcards": [
         {
           "id": "airport-connections",
-          "title": "Airport connections",
+          "title": "Major airports",
           "fact_ids": [
             "d6109112-f10f-4ff7-aa9d-22a49727b31b"
           ],
@@ -171,7 +171,7 @@
         },
         {
           "id": "city-transfer",
-          "title": "City transfers",
+          "title": "Madrid-Barajas buses",
           "fact_ids": [
             "b9009a8d-ab30-5a3d-98b9-70b1b4738c56"
           ],
@@ -182,7 +182,7 @@
     },
     {
       "id": "around",
-      "title": "around",
+      "title": "Getting around",
       "subcards": [
         {
           "id": "trains",
@@ -206,7 +206,7 @@
     },
     {
       "id": "safety",
-      "title": "safety",
+      "title": "Safety",
       "subcards": [
         {
           "id": "advisories",
@@ -239,7 +239,7 @@
     },
     {
       "id": "culture",
-      "title": "culture",
+      "title": "Local culture",
       "subcards": [
         {
           "id": "laws",
