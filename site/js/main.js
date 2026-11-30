@@ -3,8 +3,9 @@ import { GUIDES, STAGES, PURPOSES, guideById, groupFacts, emergencyNumbers, purp
 import { tripFromQuery, tripToQuery, rememberDescription, tripDays, formatRange, factQuery, DEMO_TRIP } from "./trip.js";
 import { enter, wireDialogs, staggerMenu, shake } from "./motion.js";
 import { loadJapanResearch } from "./japan-subcards.js";
+import { loadArgentinaResearch } from "./argentina-subcards.js";
 import { loadCountryTopics } from "./country-topics.js?v=20261110-original24";
-import { topicsForGuide } from "./topics.js?v=20261110-original24";
+import { topicsForGuide } from "./topics.js?v=20261129-argentina";
 import { session, signIn, signUp, signOut } from "./auth.js";
 import { listTrips, loadTrip, saveTrip, deleteTrip, fromRow, savedChecks } from "./saved-trips.js";
 
@@ -490,7 +491,8 @@ function wireTrip() {
 
 // ---------- guide ----------
 
-const loadTopicData = (country) => (country === "japan" ? loadJapanResearch() : loadCountryTopics());
+const loadTopicData = (country) => country === "japan" ? loadJapanResearch()
+  : country === "argentina" ? loadArgentinaResearch() : loadCountryTopics();
 
 function sidebar({ label, back, backText, button, links }) {
   return `<nav class="sidebar" aria-label="${label}">

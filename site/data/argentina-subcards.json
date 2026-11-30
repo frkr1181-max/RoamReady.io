@@ -1,0 +1,537 @@
+{
+  "country": "argentina",
+  "organized_at": "2026-11-29",
+  "publication_status": "Argentina topic mapping built from published facts in the saved Supabase snapshot; only API-eligible facts are rendered.",
+  "cards": [
+    {
+      "id": "entry",
+      "title": "Entry & documents",
+      "subcards": [
+        {
+          "id": "visas",
+          "title": "Visa",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "ee630246-8edf-5b32-b341-2821f1d1c08a",
+            "9f7d9950-3d1f-584d-9f13-3f2fca29f9ac"
+          ],
+          "fact_titles": [
+            "Passport and permission checks",
+            "Short tourist stays"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "passport",
+          "title": "Passport",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "ee630246-8edf-5b32-b341-2821f1d1c08a"
+          ],
+          "fact_titles": [
+            "Passport and permission checks"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "medicine",
+          "title": "Medicine",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "f9e524c1-0135-56e1-bd67-ac52abfba7bb"
+          ],
+          "fact_titles": [
+            "Medicine import preparation"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "ee630246-8edf-5b32-b341-2821f1d1c08a",
+        "9f7d9950-3d1f-584d-9f13-3f2fca29f9ac",
+        "f9e524c1-0135-56e1-bd67-ac52abfba7bb"
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money & payments",
+      "subcards": [
+        {
+          "id": "currency",
+          "title": "Currency",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "783c4fdb-0d93-597f-b544-bc2401c211ad"
+          ],
+          "fact_titles": [
+            "Currency and payment planning"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "cash",
+          "title": "Cash & ATMs",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "783c4fdb-0d93-597f-b544-bc2401c211ad"
+          ],
+          "fact_titles": [
+            "Currency and payment planning"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "tax-free",
+          "title": "Tax-free shopping",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "9208dd08-3287-5cd4-ac56-39afe410069f"
+          ],
+          "fact_titles": [
+            "Tax treatment for visitor purchases"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "783c4fdb-0d93-597f-b544-bc2401c211ad",
+        "9208dd08-3287-5cd4-ac56-39afe410069f"
+      ]
+    },
+    {
+      "id": "phones",
+      "title": "Phones & tech",
+      "subcards": [
+        {
+          "id": "esim",
+          "title": "SIM, eSIM & roaming",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "d9d18f31-b29b-54e0-a90b-5ea6ee790939"
+          ],
+          "fact_titles": [
+            "Take your passport when arranging a Personal tourist line"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "wifi",
+          "title": "Wi-Fi",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "d096b43c-ba57-5523-a5c1-e6cec8e5329d"
+          ],
+          "fact_titles": [
+            "Wi-Fi at the named airport or venue"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "electricity",
+          "title": "Plugs & voltage",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "84a30d3e-622f-5b5f-bc28-5e005f476d5e"
+          ],
+          "fact_titles": [
+            "Plugs, supply, and device compatibility"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "d9d18f31-b29b-54e0-a90b-5ea6ee790939",
+        "d096b43c-ba57-5523-a5c1-e6cec8e5329d",
+        "84a30d3e-622f-5b5f-bc28-5e005f476d5e"
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "subcards": [
+        {
+          "id": "insurance",
+          "title": "Insurance",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "670a0caa-f3e3-5633-bf43-fbed3dcfb305"
+          ],
+          "fact_titles": [
+            "Medical and evacuation insurance preparation"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "vaccines",
+          "title": "Vaccines & health precautions",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "3aa7b5fa-ce99-5405-afda-04383f0dc94c"
+          ],
+          "fact_titles": [
+            "Health preparation for your itinerary"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "medicines",
+          "title": "Medicine",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "f9e524c1-0135-56e1-bd67-ac52abfba7bb"
+          ],
+          "fact_titles": [
+            "Medicine import preparation"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "care",
+          "title": "Finding care",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "682cbcf2-868e-5c81-9d96-1f5a6f45bda7"
+          ],
+          "fact_titles": [
+            "Finding and paying for care"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "670a0caa-f3e3-5633-bf43-fbed3dcfb305",
+        "3aa7b5fa-ce99-5405-afda-04383f0dc94c",
+        "f9e524c1-0135-56e1-bd67-ac52abfba7bb",
+        "682cbcf2-868e-5c81-9d96-1f5a6f45bda7"
+      ]
+    },
+    {
+      "id": "there",
+      "title": "Getting there",
+      "subcards": [
+        {
+          "id": "airport-1",
+          "title": "Airports & terminals",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "c8c26c6f-6021-513f-a78c-f17a44cae613"
+          ],
+          "fact_titles": [
+            "Ezeiza Airport: arrival planning"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "airport-2",
+          "title": "Airport connections",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "ac8032d0-60a7-57ee-a734-2a4708b5a3d7"
+          ],
+          "fact_titles": [
+            "Alternative airport: check the actual flight"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "arrival-steps",
+          "title": "Arrival steps",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "476667a3-1e87-52cc-a673-a04315f75975"
+          ],
+          "fact_titles": [
+            "Check your baggage declaration before arrival"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "city-transfer",
+          "title": "City transfers",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "0783caf6-2c7e-5d83-8805-d72fbdd5fa50"
+          ],
+          "fact_titles": [
+            "Airport and city-transfer planning"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "c8c26c6f-6021-513f-a78c-f17a44cae613",
+        "ac8032d0-60a7-57ee-a734-2a4708b5a3d7",
+        "476667a3-1e87-52cc-a673-a04315f75975",
+        "0783caf6-2c7e-5d83-8805-d72fbdd5fa50"
+      ]
+    },
+    {
+      "id": "around",
+      "title": "Getting around",
+      "subcards": [
+        {
+          "id": "buses",
+          "title": "Buses",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "11c4540e-b29d-50e3-8604-cd991b675132"
+          ],
+          "fact_titles": [
+            "Bus routes and operator checks"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "taxis",
+          "title": "Taxis",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "0783caf6-2c7e-5d83-8805-d72fbdd5fa50"
+          ],
+          "fact_titles": [
+            "Airport and city-transfer planning"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "overview",
+          "title": "Planning overview",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "747a08eb-4d85-50e7-ad5c-24c657b88409"
+          ],
+          "fact_titles": [
+            "Check the rail operator for each route"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "11c4540e-b29d-50e3-8604-cd991b675132",
+        "0783caf6-2c7e-5d83-8805-d72fbdd5fa50",
+        "747a08eb-4d85-50e7-ad5c-24c657b88409"
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety",
+      "subcards": [
+        {
+          "id": "advisories",
+          "title": "Travel advisories",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "7c3e3e20-0f7e-5023-9986-8d299eef7225"
+          ],
+          "fact_titles": [
+            "U.S. advisory and regional precautions"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "emergencies",
+          "title": "Emergency help",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "02669bda-7a78-53fd-8230-2fb91d118b04"
+          ],
+          "fact_titles": [
+            "Emergency help and U.S. assistance"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "hazards",
+          "title": "Weather & natural hazards",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "680a012a-72eb-573c-920f-a8cfda5fc381"
+          ],
+          "fact_titles": [
+            "Local hazards and warning services"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "solo",
+          "title": "Personal safety",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "0783caf6-2c7e-5d83-8805-d72fbdd5fa50",
+            "7c3e3e20-0f7e-5023-9986-8d299eef7225"
+          ],
+          "fact_titles": [
+            "Airport and city-transfer planning",
+            "U.S. advisory and regional precautions"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "7c3e3e20-0f7e-5023-9986-8d299eef7225",
+        "02669bda-7a78-53fd-8230-2fb91d118b04",
+        "680a012a-72eb-573c-920f-a8cfda5fc381",
+        "0783caf6-2c7e-5d83-8805-d72fbdd5fa50"
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Local culture",
+      "subcards": [
+        {
+          "id": "etiquette",
+          "title": "Etiquette",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "16c88480-a4ee-55fb-80e3-de2f9047116f"
+          ],
+          "fact_titles": [
+            "Local etiquette and host guidance"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "tipping",
+          "title": "Tipping",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "d81ccafa-0877-531c-9876-31851c975636"
+          ],
+          "fact_titles": [
+            "Tipping and service charges"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "venue",
+          "title": "Venue rules",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "48ab9ff4-f478-5ae7-9107-11ebfbf4d284"
+          ],
+          "fact_titles": [
+            "Buenos Aires cultural examples"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "laws",
+          "title": "Local laws",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "55d9c47a-df7d-5ad2-beff-3233ac61b82d"
+          ],
+          "fact_titles": [
+            "Local legal and identification precautions"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        },
+        {
+          "id": "overview",
+          "title": "Planning overview",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "48ab9ff4-f478-5ae7-9107-11ebfbf4d284"
+          ],
+          "fact_titles": [
+            "Buenos Aires cultural examples"
+          ],
+          "coverage_note": "Partial supporting information; not a claim that every detail of this subcard is answered.",
+          "research": [],
+          "excerpts": {},
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "16c88480-a4ee-55fb-80e3-de2f9047116f",
+        "d81ccafa-0877-531c-9876-31851c975636",
+        "48ab9ff4-f478-5ae7-9107-11ebfbf4d284",
+        "55d9c47a-df7d-5ad2-beff-3233ac61b82d"
+      ]
+    }
+  ]
+}
