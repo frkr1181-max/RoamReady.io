@@ -250,7 +250,7 @@
       "subcards": [
         {
           "id": "airport-1",
-          "title": "Airports & terminals",
+          "title": "Ezeiza Airport",
           "status": "supporting_information_found",
           "fact_ids": [
             "c8c26c6f-6021-513f-a78c-f17a44cae613"
@@ -265,7 +265,7 @@
         },
         {
           "id": "airport-2",
-          "title": "Airport connections",
+          "title": "Aeroparque Jorge Newbery",
           "status": "supporting_information_found",
           "fact_ids": [
             "ac8032d0-60a7-57ee-a734-2a4708b5a3d7"

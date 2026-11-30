@@ -765,7 +765,7 @@
           "subcards": [
             {
               "id": "airport-1",
-              "title": "Airports & terminals",
+              "title": "Ezeiza Airport",
               "passages": [
                 {
                   "fact_id": "c8c26c6f-6021-513f-a78c-f17a44cae613",
@@ -777,7 +777,7 @@
             },
             {
               "id": "airport-2",
-              "title": "Airport connections",
+              "title": "Aeroparque Jorge Newbery",
               "passages": [
                 {
                   "fact_id": "ac8032d0-60a7-57ee-a734-2a4708b5a3d7",
