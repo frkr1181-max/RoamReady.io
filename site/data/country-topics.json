@@ -13652,6 +13652,18 @@
           "id": "there",
           "subcards": [
             {
+              "id": "airport-connections",
+              "title": "Airport connections",
+              "passages": [
+                {
+                  "fact_id": "d6109112-f10f-4ff7-aa9d-22a49727b31b",
+                  "original_summary": "Spain.info identifies Madrid, Barcelona, Palma de Mallorca, Málaga-Costa del Sol, Alicante-Elche, Gran Canaria and Tenerife Sur among the airports with the most international flight connections. It says airports link to rail, taxi, bus or metro services, and most are less than 20 km from city centres. Check the destination airport’s official page for current routes, stops, fares and service times.",
+                  "text": "Spain.info identifies Madrid, Barcelona, Palma de Mallorca, Málaga-Costa del Sol, Alicante-Elche, Gran Canaria and Tenerife Sur among the airports with the most international flight connections. It says airports link to rail, taxi, bus or metro services, and most are less than 20 km from city centres. Check the destination airport’s official page for current routes, stops, fares and service times.",
+                  "sentence_index": 0
+                }
+              ]
+            },
+            {
               "id": "city-transfer",
               "title": "City transfers",
               "passages": [

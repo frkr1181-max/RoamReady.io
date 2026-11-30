@@ -9,7 +9,7 @@
   "docs/research/publication-2026-11-10-japan/entry-expansion-facts.json",
   "docs/research/publication-2026-11-10-japan/arrival-expansion-facts.json"
  ],
- "newest_check": "2026-11-11",
+ "newest_check": "2026-11-29",
  "destinations": [
   {
    "slug": "algeria",
@@ -16438,19 +16438,20 @@
    "destination_slug": "spain",
    "category": "safety",
    "title": "U.S. advisory and regional risk",
-   "plain_summary": "Level 2 for terrorism and unrest. The current advisory adds Level 3 for Ceuta; read that locality-specific warning separately from mainland resort or city guidance. Recheck the linked advisory and local alerts before departure.",
+   "plain_summary": "As of November 29, 2026, the U.S. Department of State rates Spain Level 2: exercise increased caution because of terrorism and unrest. It separately advises reconsidering travel to Ceuta (Level 3). Review the live advisory and locality-specific guidance before departure.",
    "official_text_excerpt": "",
    "min_stay_days": null,
    "max_stay_days": null,
    "applies_to_purposes": null,
    "applicability_status": "general",
-   "last_verified_at": "2026-11-10",
+   "last_verified_at": "2026-11-29",
    "sources": [
     {
-     "title": "Spain: U.S. traveler requirements and advisory",
+     "title": "Spain Travel Advisory | Travel.State.gov",
      "organization": "U.S. Department of State",
      "url": "https://travel.state.gov/en/international-travel/travel-advisories/spain.html",
-     "checked_at": "2026-11-10"
+     "checked_at": "2026-11-29",
+     "detail": "Level 2 for Spain; Ceuta Level 3"
     }
    ]
   },
@@ -18795,6 +18796,33 @@
      "organization": "UK Foreign, Commonwealth & Development Office",
      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security",
      "checked_at": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "id": "d6109112-f10f-4ff7-aa9d-22a49727b31b",
+   "destination_slug": "spain",
+   "category": "arrival",
+   "title": "Spain airport connections and onward transport",
+   "plain_summary": "Spain.info identifies Madrid, Barcelona, Palma de Mallorca, Málaga-Costa del Sol, Alicante-Elche, Gran Canaria and Tenerife Sur among the airports with the most international flight connections. It says airports link to rail, taxi, bus or metro services, and most are less than 20 km from city centres. Check the destination airport’s official page for current routes, stops, fares and service times.",
+   "official_text_excerpt": "Most Spanish airports have flight connections to major cities all over the world. The airports with the most international flight connections include Madrid, Barcelona, Palma de Mallorca, Malaga-Costa del Sol, Alicante-Elche, Gran Canaria and Tenerife Sur. In turn, the airports are connected to an extensive transport network, taking you to your final destination by train, taxi, bus or metro. The majority are located less than 20 kilometres from the city centre.",
+   "min_stay_days": null,
+   "max_stay_days": null,
+   "applies_to_purposes": null,
+   "applicability_status": "general",
+   "last_verified_at": "2026-11-29",
+   "sources": [
+    {
+     "title": "Flying to Spain. Spanish Airports | Spain.info",
+     "organization": "Turespaña (Spain’s official tourism website)",
+     "url": "https://www.spain.info/en/discover-spain/travelling-spain-plane-airports/",
+     "checked_at": "2026-11-29"
+    },
+    {
+     "title": "Network of airports in Spain | Aena",
+     "organization": "Aena",
+     "url": "https://www.aena.es/en/passengers/our-airports.html",
+     "checked_at": "2026-11-29"
     }
    ]
   }
