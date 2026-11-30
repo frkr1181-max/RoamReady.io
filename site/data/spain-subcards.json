@@ -1,0 +1,256 @@
+{
+  "country": "spain",
+  "organized_at": "2026-11-29",
+  "publication_status": "Spain topics map to published Supabase fact IDs; only API-eligible facts are rendered.",
+  "cards": [
+    {
+      "id": "entry",
+      "title": "entry",
+      "subcards": [
+        {
+          "id": "visas",
+          "title": "Visa",
+          "fact_ids": [
+            "e16533ad-512e-50bc-ad26-ba2a717d11b4",
+            "e0616aeb-4df2-5736-adc4-d0c9763e7bdf"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "passport",
+          "title": "Passport",
+          "fact_ids": [
+            "2ecd77ee-c3a3-518d-9ec7-3c1340065449"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "forms",
+          "title": "Arrival forms",
+          "fact_ids": [
+            "dfd9784b-125b-567c-a3fd-622f4f9fdbe1",
+            "041ef373-66fe-5ffd-8343-42bccb1a134b"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "medicine",
+          "title": "Medicine",
+          "fact_ids": [
+            "ac470688-f443-5431-af98-c88195c43d0f"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "money",
+      "subcards": [
+        {
+          "id": "currency",
+          "title": "Currency",
+          "fact_ids": [
+            "772fe1ef-79eb-56e2-80c5-e7e309668308"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "cash",
+          "title": "Cash & ATMs",
+          "fact_ids": [
+            "1d555dd4-e30e-5c91-acda-88c3b6da8a41"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "cards",
+          "title": "Cards & transit cards",
+          "fact_ids": [
+            "5b522a7b-c100-57ac-8f92-52a668e71bc7"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    },
+    {
+      "id": "phones",
+      "title": "phones",
+      "subcards": [
+        {
+          "id": "esim",
+          "title": "SIM, eSIM & roaming",
+          "fact_ids": [
+            "a5f24a66-14ec-59ee-b2e6-e671f9be8815"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "wifi",
+          "title": "Wi-Fi",
+          "fact_ids": [
+            "b3bf92b8-908d-58da-9b93-c9799cad9ac9"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "electricity",
+          "title": "Plugs & voltage",
+          "fact_ids": [
+            "aff80b2c-4924-5f9a-9cee-4920bd685f67"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "health",
+      "subcards": [
+        {
+          "id": "insurance",
+          "title": "Insurance",
+          "fact_ids": [
+            "4718fd31-532e-562d-aec1-7cae375443c6"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "vaccines",
+          "title": "Vaccines & health precautions",
+          "fact_ids": [
+            "918e0e31-dfba-51d4-881f-9aa3cba7618d",
+            "2edf27d5-70be-55ae-b54f-6c9ce636d94b"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "medicines",
+          "title": "Medicine",
+          "fact_ids": [
+            "ac470688-f443-5431-af98-c88195c43d0f"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "care",
+          "title": "Finding care",
+          "fact_ids": [
+            "f351e6ee-784f-5fbc-8f77-a4230c91af6c"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "title": "there",
+      "subcards": [
+        {
+          "id": "airport-connections",
+          "title": "Airport connections",
+          "fact_ids": [
+            "d6109112-f10f-4ff7-aa9d-22a49727b31b"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "city-transfer",
+          "title": "City transfers",
+          "fact_ids": [
+            "b9009a8d-ab30-5a3d-98b9-70b1b4738c56"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    },
+    {
+      "id": "around",
+      "title": "around",
+      "subcards": [
+        {
+          "id": "trains",
+          "title": "Rail",
+          "fact_ids": [
+            "864ac9e6-9aeb-59c3-8d83-5524f63e5621"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "taxis",
+          "title": "Taxis",
+          "fact_ids": [
+            "592bfbc6-0b0d-5018-bf93-627513223d8d"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "safety",
+      "subcards": [
+        {
+          "id": "advisories",
+          "title": "Travel advisories",
+          "fact_ids": [
+            "8bf8a9b0-4a0c-5f0b-b5d7-207a8218979f"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "emergencies",
+          "title": "Emergency help",
+          "fact_ids": [
+            "7f31f908-5893-5f26-90e0-ba7a1608c98e"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        },
+        {
+          "id": "hazards",
+          "title": "Weather & natural hazards",
+          "fact_ids": [
+            "765bbeb7-f15b-5638-9dff-85ae406b7978"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "culture",
+      "subcards": [
+        {
+          "id": "laws",
+          "title": "Local laws",
+          "fact_ids": [
+            "b9cd1a20-34ac-522c-aa7a-0e3abee66475"
+          ],
+          "status": "supporting_information_found",
+          "research": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { guideById } from './guides.js';
 import { japanSubcards } from './japan-subcards.js';
 import { argentinaSubcards } from './argentina-subcards.js';
+import { spainSubcards } from './spain-subcards.js';
 import { countrySubcards } from './country-topics.js?v=20261110-original24';
 
 // The caller supplies only facts eligible for the current trip.
@@ -12,6 +13,8 @@ export function topicsForGuide(country,guideId,eligibleFacts,countryData){
   if(country==='japan')return japanSubcards(countryData,guideId,eligibleFacts)
     .filter(topic=>topic.facts.length);
   if(country==='argentina')return argentinaSubcards(countryData,guideId,eligibleFacts)
+    .filter(topic=>topic.facts.length);
+  if(country==='spain'&&countryData?.country==='spain')return spainSubcards(countryData,guideId,eligibleFacts)
     .filter(topic=>topic.facts.length);
   const connected=countrySubcards(countryData,country,guide,eligibleFacts);
   if(connected)return connected;
