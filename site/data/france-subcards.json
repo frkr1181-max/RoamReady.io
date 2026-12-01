@@ -1,0 +1,510 @@
+{
+  "country": "france",
+  "organized_at": "2026-11-30",
+  "publication_status": "France guide topics map to published fact IDs; the loader only renders API-eligible facts.",
+  "cards": [
+    {
+      "id": "entry",
+      "title": "Entry & documents",
+      "subcards": [
+        {
+          "id": "visas",
+          "title": "Visa",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "7cd0e676-e060-5856-862f-7dcd91104ee6"
+          ],
+          "fact_titles": [
+            "Short tourism within the Schengen limit"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Short tourism within the Schengen limit": "U.S. tourists may usually visit Schengen for 90 days in 180, counting all member countries together. Earlier visits count. Employment and longer stays need separate permission."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "passport",
+          "title": "Passport",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "87005616-51d8-5410-bf76-b31af859717c"
+          ],
+          "fact_titles": [
+            "Passport and permission checks"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Passport and permission checks": "Carry a passport valid for three months beyond Schengen departure and a blank page. France does not accept the 12-page U.S. emergency passport for entry."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "medicine",
+          "title": "Medicine",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "a5fcf337-74c3-5160-bd5c-571041504bba"
+          ],
+          "fact_titles": [
+            "Medicine import preparation"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Medicine import preparation": "Confirm import permission with France’s medicines authority before packing. Check the active ingredient, quantity and trip length; keep original packaging and prescription documentation. This preparation guidance does not establish permission for a specific drug."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "7cd0e676-e060-5856-862f-7dcd91104ee6",
+        "87005616-51d8-5410-bf76-b31af859717c",
+        "a5fcf337-74c3-5160-bd5c-571041504bba"
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money & payments",
+      "subcards": [
+        {
+          "id": "currency",
+          "title": "Currency",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "e6cf04f2-4402-5b24-91fa-bcf8f24ad872"
+          ],
+          "fact_titles": [
+            "Currency and payment planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Currency and payment planning": "France uses the euro (EUR). Obtain a dated USD/EUR quote before exchanging; a reference rate does not include every bank or exchange fee."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "tax-free",
+          "title": "Tax-free shopping",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "e6b41b12-dee0-56cb-81fe-f201474ecc83"
+          ],
+          "fact_titles": [
+            "Tax treatment for visitor purchases"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Tax treatment for visitor purchases": "Eligible non-EU residents can ask a participating retailer for a PABLO tax-refund form. Validate export when leaving the EU; the retailer or refund operator handles repayment."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "e6cf04f2-4402-5b24-91fa-bcf8f24ad872",
+        "e6b41b12-dee0-56cb-81fe-f201474ecc83"
+      ]
+    },
+    {
+      "id": "phones",
+      "title": "Phones & tech",
+      "subcards": [
+        {
+          "id": "esim",
+          "title": "SIM, eSIM & roaming",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "86718d1f-58df-55db-826a-24c07992746b"
+          ],
+          "fact_titles": [
+            "Orange Travel eSIM option"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Orange Travel eSIM option": "Orange Travel advertises eSIM plans for France and lists compatible devices. Confirm the phone is unlocked and compatible, and check activation, coverage, call/SMS, hotspot, and data limits for the selected plan. Prices are not fixed in this fact."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "wifi",
+          "title": "Wi-Fi",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "da1cf4d8-4d5f-5d70-9383-f453d9789315"
+          ],
+          "fact_titles": [
+            "Wi-Fi at the named airport or venue"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Wi-Fi at the named airport or venue": "Nice Côte d’Azur Airport offers free Wi-Fi. Follow its current login instructions. This is a Nice Airport example, not a promise for every French airport."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "electricity",
+          "title": "Plugs & voltage",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "6b1282d0-1b9f-539a-b974-f1d21a605d52"
+          ],
+          "fact_titles": [
+            "Plugs, supply, and device compatibility"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Plugs, supply, and device compatibility": "Electrical Safety First lists Type C/E plugs, 230 V, and 50 Hz. Check each device's input label and the actual outlet. A plug adapter changes fit, not voltage. A 120 V-only appliance needs manufacturer-approved conversion or should be left at home."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "86718d1f-58df-55db-826a-24c07992746b",
+        "da1cf4d8-4d5f-5d70-9383-f453d9789315",
+        "6b1282d0-1b9f-539a-b974-f1d21a605d52"
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "subcards": [
+        {
+          "id": "insurance",
+          "title": "Insurance",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "6acc9c0d-adcb-596d-ad87-e63b82c4759a"
+          ],
+          "fact_titles": [
+            "Medical and evacuation insurance preparation"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Medical and evacuation insurance preparation": "Check cover for your full France itinerary and activities. Confirm treatment and evacuation cover, exclusions for existing conditions and activities, how a hospital is paid, and the insurer’s assistance number."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "vaccines",
+          "title": "Vaccines & health precautions",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "ea962211-3828-59d5-a173-962a6e48cbf8"
+          ],
+          "fact_titles": [
+            "Health preparation for your itinerary"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Health preparation for your itinerary": "Prevent tick and other insect bites during outdoor activities. Review routine vaccines, including measles protection. Any global CDC notice is not by itself a country-specific outbreak report. Arrange advice before travel; this summary does not prescribe treatment."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "medicines",
+          "title": "Medicine",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "a5fcf337-74c3-5160-bd5c-571041504bba"
+          ],
+          "fact_titles": [
+            "Medicine import preparation"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Medicine import preparation": "Confirm import permission with France’s medicines authority before packing. Check the active ingredient, quantity and trip length; keep original packaging and prescription documentation. This preparation guidance does not establish permission for a specific drug."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "care",
+          "title": "Finding care",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "819eb224-dd08-565f-b8f7-ae854de54b6c",
+            "ea962211-3828-59d5-a173-962a6e48cbf8"
+          ],
+          "fact_titles": [
+            "Finding and paying for care",
+            "Health preparation for your itinerary"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Finding and paying for care": "The linked FCDO directory lists hospitals in several major cities with some English-speaking staff. Confirm fees and insurance billing; U.S. visitors should not assume European health-card coverage.",
+            "Health preparation for your itinerary": "Ask a clinician about advice for the exact itinerary and personal health."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "6acc9c0d-adcb-596d-ad87-e63b82c4759a",
+        "ea962211-3828-59d5-a173-962a6e48cbf8",
+        "a5fcf337-74c3-5160-bd5c-571041504bba",
+        "819eb224-dd08-565f-b8f7-ae854de54b6c"
+      ]
+    },
+    {
+      "id": "there",
+      "title": "Getting there",
+      "subcards": [
+        {
+          "id": "arrival-steps",
+          "title": "Arrival steps",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "7cb629a1-e642-549a-a669-8eba1341edab"
+          ],
+          "fact_titles": [
+            "Arrival paperwork and declaration checks"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Arrival paperwork and declaration checks": "Check the destination’s customs declarations and restricted-goods rules before packing. Have supporting travel documents available and follow the instructions at your actual entry point."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "city-transfer",
+          "title": "City transfers",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "172a36b6-d2ad-5583-b82a-14e8ea92221a",
+            "54dd16c4-6207-51cc-b56d-99b951f666f9"
+          ],
+          "fact_titles": [
+            "Airport and city-transfer planning",
+            "Paris airport ground transport"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Airport and city-transfer planning": "Use the linked airport or transport operator’s published ground-transport information. Confirm the pickup location, destination and fare before setting off.",
+            "Paris airport ground transport": "Île-de-France Mobilités publishes transport and accessibility information for Paris airports, including Orly services. Confirm the exact airport, route, current service, and ticket before travel; this is Paris-region guidance."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "7cb629a1-e642-549a-a669-8eba1341edab",
+        "172a36b6-d2ad-5583-b82a-14e8ea92221a",
+        "54dd16c4-6207-51cc-b56d-99b951f666f9"
+      ]
+    },
+    {
+      "id": "around",
+      "title": "Getting around",
+      "subcards": [
+        {
+          "id": "subway",
+          "title": "Metro & local transit",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "c624ae12-d41b-5083-867a-5e6d4591bb49"
+          ],
+          "fact_titles": [
+            "Local urban transport tickets and routes"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Local urban transport tickets and routes": "RATP explains Paris-area rail tickets and the separate airport ticket. Check the ticket that covers your route; a standard city ticket may not cover an airport rail journey."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "trains",
+          "title": "Rail",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "4d6a9e92-881f-5e8b-9389-90fcef3748c3"
+          ],
+          "fact_titles": [
+            "Plan train journeys with SNCF Connect"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Plan train journeys with SNCF Connect": "SNCF Connect can help you plan and book French rail journeys and some connecting transport. Its official iOS and Android apps include services such as TGV INOUI, TER, and INTERCITÉS, with other operators and local networks offered where supported. Check whether the ticket covers the whole route, any seat reservation, and the change or refund conditions. Local transport tickets and long-distance train tickets are not automatically interchangeable."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "buses",
+          "title": "Buses",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "beaf1276-e0da-509c-b3c2-6ca7deb9d956"
+          ],
+          "fact_titles": [
+            "Bus routes and operator checks"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Bus routes and operator checks": "The linked official bus and coach source provides route-planning information. Check the operator, stops, tickets and current timetable for your journey before departure."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "taxis",
+          "title": "Taxis",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "172a36b6-d2ad-5583-b82a-14e8ea92221a"
+          ],
+          "fact_titles": [
+            "Airport and city-transfer planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Airport and city-transfer planning": "Use the linked airport or transport operator’s published ground-transport information. Confirm the pickup location, destination and fare before setting off."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "c624ae12-d41b-5083-867a-5e6d4591bb49",
+        "4d6a9e92-881f-5e8b-9389-90fcef3748c3",
+        "beaf1276-e0da-509c-b3c2-6ca7deb9d956",
+        "172a36b6-d2ad-5583-b82a-14e8ea92221a"
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety",
+      "subcards": [
+        {
+          "id": "advisories",
+          "title": "Travel advisories",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "f8fa87b3-0da6-5a43-b73a-761771b72a76"
+          ],
+          "fact_titles": [
+            "U.S. advisory and regional precautions"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "U.S. advisory and regional precautions": "The U.S. advisory is Level 2 for terrorism and unrest. Avoid demonstrations and review current transport and security alerts. Advisory checked November 5, 2026; recheck before departure."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "emergencies",
+          "title": "Emergency help",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "b82a783a-0dac-55cf-a93f-376e10169e58"
+          ],
+          "fact_titles": [
+            "Emergency help and U.S. assistance"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Emergency help and U.S. assistance": "General emergency: 112. Ambulance: 15. Fire: 18. Police: 17. Local services handle immediate emergencies; use the linked U.S. country page for current consular contacts."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "hazards",
+          "title": "Weather & natural hazards",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "6636c9b3-881e-5662-980f-1dc0e035ca01"
+          ],
+          "fact_titles": [
+            "Local hazards and warning services"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Local hazards and warning services": "Summer heat and wildfires, river flooding, and alpine avalanches can affect different regions. Use local warnings for the destination and season."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "f8fa87b3-0da6-5a43-b73a-761771b72a76",
+        "b82a783a-0dac-55cf-a93f-376e10169e58",
+        "6636c9b3-881e-5662-980f-1dc0e035ca01"
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Local culture",
+      "subcards": [
+        {
+          "id": "tipping",
+          "title": "Tipping",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "8bb001e3-58a5-5e11-a6f6-fca6cf5a77a3"
+          ],
+          "fact_titles": [
+            "Know the difference between service and a tip"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Know the difference between service and a tip": "In France, a tip is optional. Where a restaurant or bar charges for service, that charge is included in the bill and the displayed information must identify it. Check the bill before adding anything extra. A voluntary tip is separate from the service charge, so you do not need to treat a U.S.-style tip as an automatic additional cost."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "venue",
+          "title": "Venue rules",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "8781bea0-97d8-51c8-88d5-3f804997615b"
+          ],
+          "fact_titles": [
+            "Venue-specific cultural rules"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Venue-specific cultural rules": "Notre-Dame de Paris asks visitors to wear clothing appropriate for worship and behave respectfully. Follow its published dress and visit instructions; other sites may have different rules."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "laws",
+          "title": "Local laws",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "ac6f3aff-9ac4-5b01-96b3-d5afefc855f6"
+          ],
+          "fact_titles": [
+            "Local legal and identification precautions"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Local legal and identification precautions": "Be able to establish your identity when asked by authorities. Check the public face-covering rules and exceptions before travel."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "8bb001e3-58a5-5e11-a6f6-fca6cf5a77a3",
+        "8781bea0-97d8-51c8-88d5-3f804997615b",
+        "ac6f3aff-9ac4-5b01-96b3-d5afefc855f6"
+      ]
+    }
+  ]
+}

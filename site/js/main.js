@@ -5,8 +5,9 @@ import { enter, wireDialogs, staggerMenu, shake } from "./motion.js";
 import { loadJapanResearch } from "./japan-subcards.js";
 import { loadArgentinaResearch } from "./argentina-subcards.js";
 import { loadSpainResearch } from "./spain-subcards.js?v=20261129-spain-layout";
+import { loadFranceResearch } from "./france-subcards.js?v=20261130-france";
 import { loadCountryTopics } from "./country-topics.js?v=20261110-original24";
-import { topicsForGuide } from "./topics.js?v=20261129-spain";
+import { topicsForGuide } from "./topics.js?v=20261130-france";
 import { session, signIn, signUp, signOut } from "./auth.js";
 import { listTrips, loadTrip, saveTrip, deleteTrip, fromRow, savedChecks } from "./saved-trips.js";
 
@@ -494,7 +495,8 @@ function wireTrip() {
 
 const loadTopicData = (country) => country === "japan" ? loadJapanResearch()
   : country === "argentina" ? loadArgentinaResearch()
-  : country === "spain" ? loadSpainResearch() : loadCountryTopics();
+  : country === "spain" ? loadSpainResearch()
+  : country === "france" ? loadFranceResearch() : loadCountryTopics();
 
 function sidebar({ label, back, backText, button, links }) {
   return `<nav class="sidebar" aria-label="${label}">
