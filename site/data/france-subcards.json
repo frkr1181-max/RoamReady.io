@@ -1,6 +1,6 @@
 {
   "country": "france",
-  "organized_at": "2026-11-30",
+  "organized_at": "2026-12-01",
   "publication_status": "France guide topics map to published fact IDs; the loader only renders API-eligible facts.",
   "cards": [
     {
@@ -276,22 +276,36 @@
           "display_titles": {}
         },
         {
+          "id": "paris-airports",
+          "title": "Paris airports",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "54dd16c4-6207-51cc-b56d-99b951f666f9"
+          ],
+          "fact_titles": [
+            "Paris airport ground transport"
+          ],
+          "coverage_note": "Paris airport transfer examples; schedules and fares require a current operator check.",
+          "research": [],
+          "excerpts": {
+            "Paris airport ground transport": "Paris is served by CDG, Orly (ORY), and Beauvais-Tillé (BVA). KAYAK’s guide, which says its prices and information were correct as of February 21, 2024, describes RER B and taxis at CDG, rail-to-metro or Orlybus at Orly, and a dedicated shuttle or train to Beauvais station followed by a bus or taxi to BVA. Treat this as an overview; confirm current routes, stops, schedules, and fares with the airport or operator."
+          },
+          "display_titles": {}
+        },
+        {
           "id": "city-transfer",
           "title": "City transfers",
           "status": "supporting_information_found",
           "fact_ids": [
-            "172a36b6-d2ad-5583-b82a-14e8ea92221a",
-            "54dd16c4-6207-51cc-b56d-99b951f666f9"
+            "172a36b6-d2ad-5583-b82a-14e8ea92221a"
           ],
           "fact_titles": [
-            "Airport and city-transfer planning",
-            "Paris airport ground transport"
+            "Airport and city-transfer planning"
           ],
           "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
           "research": [],
           "excerpts": {
-            "Airport and city-transfer planning": "Use the linked airport or transport operator’s published ground-transport information. Confirm the pickup location, destination and fare before setting off.",
-            "Paris airport ground transport": "Île-de-France Mobilités publishes transport and accessibility information for Paris airports, including Orly services. Confirm the exact airport, route, current service, and ticket before travel; this is Paris-region guidance."
+            "Airport and city-transfer planning": "Use the linked airport or transport operator’s published ground-transport information. Confirm the pickup location, destination and fare before setting off."
           },
           "display_titles": {}
         }

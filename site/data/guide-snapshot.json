@@ -9,7 +9,7 @@
   "docs/research/publication-2026-11-10-japan/entry-expansion-facts.json",
   "docs/research/publication-2026-11-10-japan/arrival-expansion-facts.json"
  ],
- "newest_check": "2026-11-29",
+ "newest_check": "2026-12-01",
  "destinations": [
   {
    "slug": "algeria",
@@ -7141,19 +7141,26 @@
    "destination_slug": "france",
    "category": "arrival",
    "title": "Paris airport ground transport",
-   "plain_summary": "Île-de-France Mobilités publishes transport and accessibility information for Paris airports, including Orly services. Confirm the exact airport, route, current service, and ticket before travel; this is Paris-region guidance.",
+   "plain_summary": "Paris is served by CDG, Orly (ORY), and Beauvais-Tillé (BVA). KAYAK’s guide, which says its prices and information were correct as of February 21, 2024, describes RER B and taxis at CDG, rail-to-metro or Orlybus at Orly, and a dedicated shuttle or train to Beauvais station followed by a bus or taxi to BVA. Treat this as an overview; confirm current routes, stops, schedules, and fares with the airport or operator.",
    "official_text_excerpt": null,
    "min_stay_days": null,
    "max_stay_days": null,
    "applies_to_purposes": null,
    "applicability_status": "general",
-   "last_verified_at": "2026-11-05",
+   "last_verified_at": "2026-12-01",
    "sources": [
     {
      "title": "Paris airport ground transport",
      "organization": "Île-de-France Mobilités",
      "url": "https://www.iledefrance-mobilites.fr/en/acceder-aux-aeroports",
      "checked_at": "2026-11-05"
+    },
+    {
+     "title": "A complete traveler's guide to airports in Paris | KAYAK",
+     "organization": "KAYAK Travel Hacker Blog",
+     "url": "https://www.kayak.com/news/airports-in-paris/",
+     "checked_at": "2026-12-01",
+     "detail": "Paris airport names and transfer modes only; the article says prices and information were correct as of 2024-02-21. Confirm current routes, schedules, and fares with the airport or operator."
     }
    ]
   },
