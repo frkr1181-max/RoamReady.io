@@ -1,6 +1,6 @@
 let pending;
 export async function loadAustraliaResearch(){
- if(!pending)pending=fetch('data/australia-subcards.json?v=20261201-australia').then(response=>{
+ if(!pending)pending=fetch('data/australia-subcards.json?v=20261201-australia-arrival').then(response=>{
   if(!response.ok)throw new Error('Australia topic research could not load. Please try again.');return response.json();
  }).catch(error=>{pending=null;throw error;});
  return pending;
