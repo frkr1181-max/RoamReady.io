@@ -298,7 +298,7 @@
       "subcards": [
         {
           "id": "airport-1",
-          "title": "Airports & terminals",
+          "title": "Sydney Airport",
           "status": "supporting_information_found",
           "fact_ids": [
             "826181a1-83a4-518b-acb1-5079ea2779dd"
@@ -315,7 +315,7 @@
         },
         {
           "id": "airport-2",
-          "title": "Airport connections",
+          "title": "Melbourne Airport",
           "status": "supporting_information_found",
           "fact_ids": [
             "efdb4368-6c39-5d2b-8db9-973cd61a8821"
@@ -349,7 +349,7 @@
         },
         {
           "id": "city-transfer",
-          "title": "City transfers",
+          "title": "Sydney transfers",
           "status": "supporting_information_found",
           "fact_ids": [
             "a1b3b7ff-b95f-55ad-a557-dffbc880c8e6"
