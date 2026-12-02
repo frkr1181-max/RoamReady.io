@@ -134,7 +134,7 @@ function trustSection() {
   ];
   return `<section class="section" aria-labelledby="trust">
     <h2 class="h2" id="trust">Know where your travel information comes from</h2>
-    <p>Our guides bring together information from government agencies, transport operators and official tourism organizations. Source links and verification dates show where the guidance comes from and when it was last checked.</p>
+    <p>Our guides bring together information from government agencies, transport operators and official tourism organizations. Every guide links to the official pages its information comes from.</p>
     <div class="trust">
       <ul class="trust-tiles">${tiles.map(([icon, tint, title, text]) => `<li class="card">
         <span class="icon-circle" style="background: var(--rr-guide-tint-${tint})"><img src="${A}${icon}.svg" alt="" /></span>
@@ -516,14 +516,6 @@ function sidebar({ label, back, backText, button, links }) {
 const sideLink = (href, color, current, text) =>
   `<li><a class="side-link" href="${href}" style="--dot:${color}" ${current ? 'aria-current="page"' : ""}><span class="dot" aria-hidden="true"></span>${text}</a></li>`;
 
-function matchLabel(fact) {
-  if (fact.applicability_status !== "conditional") return "";
-  const bits = [];
-  if (fact.applies_to_purposes?.length) bits.push(`${purposeById(trip.purpose)?.label ?? "your"} trip`);
-  if (fact.min_stay_days || fact.max_stay_days) bits.push(`${tripDays(trip)}-day stay`);
-  return bits.length ? `<span class="match">Matches your ${bits.join(", ")}</span>` : "";
-}
-
 async function guideView(id) {
   const guide = guideById(id);
   if (!guide) return notFound();
@@ -562,7 +554,7 @@ function topicCard(guide, topic) {
     : null;
   const summary = (lead ?? topic.facts[0]).plain_summary;
   return `<li><article class="topic"><div class="topic-body">
-    <div><h2>${esc(topic.title)}</h2><p class="small">${esc(summary)}</p><p class="small topic-status">Published supporting information</p></div>
+    <div><h2>${esc(topic.title)}</h2><p class="small">${esc(summary)}</p></div>
     <a class="learn" href="${tripLink(`topic/${guide.id}/${topic.id}`)}">Learn more<span class="visually-hidden"> about ${esc(topic.title)}</span><span class="arrow"><img src="${A}icon-arrow-small.svg" alt="" /></span></a>
   </div></article></li>`;
 }
@@ -614,8 +606,6 @@ async function topicPage(guideId, topicId) {
   const sections = topic.facts.map((f) => `<section class="detail-section">
       <h2>${esc(f.topic_title || f.title)}</h2>
       <p>${esc(f.plain_summary)}</p>
-      <p class="detail-date">Last verified ${esc(f.last_verified_at)}</p>
-      ${matchLabel(f)}
       ${f.official_text_excerpt ? `<blockquote>${esc(f.official_text_excerpt)}</blockquote>` : ""}
     </section>`).join("");
 
@@ -638,17 +628,36 @@ async function topicPage(guideId, topicId) {
 // ---------- about ----------
 
 function about() {
-  return `<div class="page plan about"><div class="band-wrap">${band(UNIVERSAL.plan, { fill: true })}
+  const audience = [
+    ["swatch-entry", "entry", "U.S. Travelers", "Entry requirements are written for travelers entering on a U.S. passport."],
+    ["purpose-leisure", "there", "Any kind of trip", "Guides offer useful information whether you’re traveling for leisure or work for short to long periods of time."],
+    ["trust-globe", "safety", "36 destinations", "Each one is organized into the same eight guides, from entry documents to local culture."],
+  ];
+  const team = [
+    ["Research", [["dion-baafi", "Dion Baafi"], ["hilna-yonas", "Hilna Yonas"]]],
+    ["Design", [["aahana-nandy", "Aahana Nandy"], ["david-doctor", "David Doctor"]]],
+    ["Development", [["divya-kandala", "Divya Kandala"], ["frankie-kramer", "Frankie Kramer"]]],
+  ];
+  return `<div class="page plan about">${band(UNIVERSAL.plan)}
     <div class="container">
       <h1 class="page-title" tabindex="-1">About RoamReady</h1>
       <div class="plan-row" style="grid-template-columns:1fr"><div class="card empty">
-        <p>RoamReady gathers the official travel rules for the country you’re visiting into one checklist and a set of plain-language guides, matched to your dates and reason for travel. Every fact links to the government or official page it came from.</p>
-        <p>Built as a CU Boulder Information Science senior capstone, for travelers with a U.S. passport.</p>
+        <p>RoamReady helps U.S.-based travelers plan international trips by bringing entry requirements and useful information about their destination together, so they can prepare for their journey.</p>
+        <p>Built by University of Colorado Boulder students as an Information Science senior capstone.</p>
       </div></div>
-    </div></div>
-    <div class="container">
-      ${howItWorks()}
-      ${trustSection()}
+      <section class="section" aria-labelledby="why">
+        <h2 class="h2" id="why">Why we built it</h2>
+        <p>Preparing for a trip will always be a daunting task. With varied rules and requirements of any aspect of the country being spread amongst websites and forums, it’s difficult to understand just where to even begin. RoamReady organizes and provides steps to take in order to face any challenge out there.</p>
+        <ul class="audience">${audience.map(([icon, tint, title, text]) => `<li class="card">
+          <span class="icon-circle" style="background: var(--rr-guide-tint-${tint})"><span class="mask-icon" style="-webkit-mask-image:url(${A}${icon}.svg);mask-image:url(${A}${icon}.svg)"></span></span>
+          <h3 class="title-m">${title}</h3><p>${text}</p></li>`).join("")}</ul>
+      </section>
+      <section class="section" aria-labelledby="team">
+        <h2 class="h2" id="team">The team</h2>
+        <ul class="team">${team.map(([group, people]) => `<li class="card">
+          <h3 class="title-m">${group}</h3>
+          <ul class="people">${people.map(([file, name]) => `<li><img class="headshot" src="assets/team/${file}.webp" alt="" width="320" height="320" loading="lazy" /><p class="person-name">${name}</p></li>`).join("")}</ul></li>`).join("")}</ul>
+      </section>
     </div></div>`;
 }
 
