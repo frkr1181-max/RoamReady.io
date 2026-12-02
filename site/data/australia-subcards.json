@@ -1,0 +1,636 @@
+{
+  "country": "australia",
+  "organized_at": "2026-12-01",
+  "publication_status": "Australia guide topics map to published fact IDs; the loader only renders API-eligible facts.",
+  "cards": [
+    {
+      "id": "entry",
+      "title": "Entry & documents",
+      "subcards": [
+        {
+          "id": "visas",
+          "title": "Visa",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "b9f3f264-02c9-5085-a0cc-b2783e9792cb",
+            "d1596105-62dc-58e2-b4d9-bd65c9c643a6"
+          ],
+          "fact_titles": [
+            "Electronic Travel Authority: application and conditions",
+            "Passport and permission checks"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Electronic Travel Authority: application and conditions": "For eligible passports, apply through the official Australian ETA app and obtain approval before travel. An ETA allows multiple visits while valid, with up to three months on each entry. It does not authorize working for an Australian business. Check the grant conditions and choose the correct visa if the main purpose is study or work.",
+            "Passport and permission checks": "A U.S. traveler needs an approved visa or Electronic Travel Authority before travel, even for a short visit."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "passport",
+          "title": "Passport",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "d1596105-62dc-58e2-b4d9-bd65c9c643a6",
+            "2ba4cb83-0ac1-50d7-81a2-8e667d300203"
+          ],
+          "fact_titles": [
+            "Passport and permission checks",
+            "Passport changes require a new ETA"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Passport and permission checks": "Carry a valid passport with space for an entry stamp.",
+            "Passport changes require a new ETA": "The ETA is linked electronically to the passport used in the application. Travel with that passport; if it expires or is replaced, the ETA ceases and a new ETA is needed. Check the approval and document details before departure."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "medicine",
+          "title": "Medicine",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "44d14cc9-1fec-51b0-82a6-2787bff4d24f"
+          ],
+          "fact_titles": [
+            "Medicine import preparation"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Medicine import preparation": "Under Australia’s traveller’s exemption, many medicines may be carried for you or an immediate family member traveling with you, generally up to a three-month supply. Keep original packaging and carry a prescription or doctor’s letter. Do not sell or supply them to others. Check exceptions and prohibited or controlled ingredients with TGA before packing; the general exemption is not blanket permission for every product."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "b9f3f264-02c9-5085-a0cc-b2783e9792cb",
+        "d1596105-62dc-58e2-b4d9-bd65c9c643a6",
+        "2ba4cb83-0ac1-50d7-81a2-8e667d300203",
+        "44d14cc9-1fec-51b0-82a6-2787bff4d24f"
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money & payments",
+      "subcards": [
+        {
+          "id": "currency",
+          "title": "Currency",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "515c5e36-b61f-5de6-81ae-452b58a92f1d"
+          ],
+          "fact_titles": [
+            "Currency and payment planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Currency and payment planning": "Australian dollar (AUD)."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "cash",
+          "title": "Cash & ATMs",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "515c5e36-b61f-5de6-81ae-452b58a92f1d"
+          ],
+          "fact_titles": [
+            "Currency and payment planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Currency and payment planning": "Carry a cash backup for remote areas; check bank and ATM fees."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "cards",
+          "title": "Cards & transit cards",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "515c5e36-b61f-5de6-81ae-452b58a92f1d"
+          ],
+          "fact_titles": [
+            "Currency and payment planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Currency and payment planning": "Cards and contactless payments are common."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "tax-free",
+          "title": "Tax-free shopping",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "c224bab3-c709-5e9a-9af9-126edb142ca6"
+          ],
+          "fact_titles": [
+            "Tax treatment for visitor purchases"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Tax treatment for visitor purchases": "Australia’s Tourist Refund Scheme can refund eligible GST/WET on goods taken out of Australia. Purchases must total at least AUD300 from the same ABN and be made within 60 days before departure. Keep original tax invoices; invoices of AUD1,000 or more need the purchaser’s name. Check inspection and departure-claim requirements before checking baggage; not every purchase qualifies."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "515c5e36-b61f-5de6-81ae-452b58a92f1d",
+        "c224bab3-c709-5e9a-9af9-126edb142ca6"
+      ]
+    },
+    {
+      "id": "phones",
+      "title": "Phones & tech",
+      "subcards": [
+        {
+          "id": "esim",
+          "title": "SIM, eSIM & roaming",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "be85a208-b3cf-5411-a4a3-c4a5fddaa1ac"
+          ],
+          "fact_titles": [
+            "Check Telstra’s visitor prepaid options"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Check Telstra’s visitor prepaid options": "Telstra offers prepaid service for overseas visitors, with physical SIM and eSIM options on supported plans. Check your phone’s compatibility, the activation and identity requirements, and coverage for the places you will visit. Compare the full price and renewal settings with your U.S. roaming plan. Do not rely on a temporary bonus allowance lasting for the whole trip, and do not assume that a network map guarantees reception on every outback route."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "wifi",
+          "title": "Wi-Fi",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "07f6ada6-a4ae-51cf-99d4-b7cf7c3a6716"
+          ],
+          "fact_titles": [
+            "Wi-Fi at the named airport or venue"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Wi-Fi at the named airport or venue": "Sydney Airport offers free Wi-Fi across its terminals. Select the official airport network and follow the login instructions. This is an airport-specific service."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "electricity",
+          "title": "Plugs & voltage",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "9645df5e-f9bf-5994-baa0-751fa29caaca"
+          ],
+          "fact_titles": [
+            "Plugs, supply, and device compatibility"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Plugs, supply, and device compatibility": "Electrical Safety First lists Type I plugs, 230 V, and 50 Hz. Check each device's input label and the actual outlet. A plug adapter changes fit, not voltage. A 120 V-only appliance needs manufacturer-approved conversion or should be left at home."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "be85a208-b3cf-5411-a4a3-c4a5fddaa1ac",
+        "07f6ada6-a4ae-51cf-99d4-b7cf7c3a6716",
+        "9645df5e-f9bf-5994-baa0-751fa29caaca"
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "subcards": [
+        {
+          "id": "insurance",
+          "title": "Insurance",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "ee36770f-46f9-5791-9155-fabf68579a88"
+          ],
+          "fact_titles": [
+            "Medical and evacuation insurance preparation"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Medical and evacuation insurance preparation": "Check cover for your full Australia itinerary and activities. Confirm treatment and evacuation cover, exclusions for existing conditions and activities, how a hospital is paid, and the insurer’s assistance number."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "vaccines",
+          "title": "Vaccines & health precautions",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "42ccb07f-2fd3-5751-921f-e507a018c7f7"
+          ],
+          "fact_titles": [
+            "Health preparation for your itinerary"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Health preparation for your itinerary": "Avoid mosquito bites. CDC identifies Japanese-encephalitis concerns in the Murray River and Outer Torres Strait Islands areas; vaccine advice depends on route, activities, and duration. Review routine vaccines, including measles protection. Any global CDC notice is not by itself a country-specific outbreak report. Arrange advice before travel; this summary does not prescribe treatment."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "medicines",
+          "title": "Medicine",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "44d14cc9-1fec-51b0-82a6-2787bff4d24f"
+          ],
+          "fact_titles": [
+            "Medicine import preparation"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Medicine import preparation": "Under Australia’s traveller’s exemption, many medicines may be carried for you or an immediate family member traveling with you, generally up to a three-month supply. Keep original packaging and carry a prescription or doctor’s letter. Do not sell or supply them to others. Check exceptions and prohibited or controlled ingredients with TGA before packing; the general exemption is not blanket permission for every product."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "care",
+          "title": "Finding care",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "c3009783-f843-5850-a07a-9913d91649c5"
+          ],
+          "fact_titles": [
+            "Finding and paying for care"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Finding and paying for care": "Visitors outside reciprocal healthcare arrangements can face high treatment costs. Confirm payment and insurance arrangements with the clinic; do not assume a U.S. passport gives Medicare eligibility."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "ee36770f-46f9-5791-9155-fabf68579a88",
+        "42ccb07f-2fd3-5751-921f-e507a018c7f7",
+        "44d14cc9-1fec-51b0-82a6-2787bff4d24f",
+        "c3009783-f843-5850-a07a-9913d91649c5"
+      ]
+    },
+    {
+      "id": "there",
+      "title": "Getting there",
+      "subcards": [
+        {
+          "id": "airport-1",
+          "title": "Airports & terminals",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "826181a1-83a4-518b-acb1-5079ea2779dd"
+          ],
+          "fact_titles": [
+            "Sydney Airport: arrival planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Sydney Airport: arrival planning": "Sydney Airport is a location-specific arrival example. Check your ticket’s airport and terminal, then use the official passenger information for onward travel."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "airport-2",
+          "title": "Airport connections",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "efdb4368-6c39-5d2b-8db9-973cd61a8821"
+          ],
+          "fact_titles": [
+            "Melbourne Airport: arrival planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Melbourne Airport: arrival planning": "Melbourne Airport is a location-specific arrival example. Check your ticket’s airport and terminal, then use the official passenger information for onward travel."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "arrival-steps",
+          "title": "Arrival steps",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "f612bba3-5ce2-5dc2-af92-b47e4234f7c5"
+          ],
+          "fact_titles": [
+            "Complete the passenger declaration and declare restricted items"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Complete the passenger declaration and declare restricted items": "Have your passport and the passenger declaration required for your flight ready at arrival. Most travelers currently use an Incoming Passenger Card; a digital Australia Travel Declaration is available only on eligible routes and flights. Declare the food, plant, animal, and other items covered by the questions. If you are unsure about something in your bag, declare it and ask a border officer."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "city-transfer",
+          "title": "City transfers",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "a1b3b7ff-b95f-55ad-a557-dffbc880c8e6"
+          ],
+          "fact_titles": [
+            "Airport and city-transfer planning"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Airport and city-transfer planning": "Sydney Airport is served by trains, buses, taxis and rideshare. Use the airport’s current directions for your terminal and the appropriate station or pickup area. Allow for road traffic and confirm the total ticket or fare; Sydney’s airport transfer is not a nationwide transport instruction."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "826181a1-83a4-518b-acb1-5079ea2779dd",
+        "efdb4368-6c39-5d2b-8db9-973cd61a8821",
+        "f612bba3-5ce2-5dc2-af92-b47e4234f7c5",
+        "a1b3b7ff-b95f-55ad-a557-dffbc880c8e6"
+      ]
+    },
+    {
+      "id": "around",
+      "title": "Getting around",
+      "subcards": [
+        {
+          "id": "subway",
+          "title": "Metro & local transit",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "56d6a0c7-2774-52ac-b031-96cbed9ae77c"
+          ],
+          "fact_titles": [
+            "Local urban transport tickets and routes"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Local urban transport tickets and routes": "Use Sydney Metro’s official route and ticket information. Check the stops, operating times and ticket conditions for your actual journey; this is a local network, not nationwide coverage."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "trains",
+          "title": "Rail",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "493a7775-dd20-5a66-be14-9b8bc9ad2a25"
+          ],
+          "fact_titles": [
+            "Allow for long distances and local transport systems"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Allow for long distances and local transport systems": "Depending on the route, travel may involve flights, trains, coaches, ferries, or local public transport. Check the local operator’s payment and service information instead of expecting one pass to work nationwide. For Sydney and the surrounding Opal network, the official Opal Travel app helps with journey information and card management; it is a regional tool."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "buses",
+          "title": "Buses",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "0f0b70d9-7407-5e98-aea9-8f3a454e9013"
+          ],
+          "fact_titles": [
+            "Melbourne SkyBus and official taxi pickups"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Melbourne SkyBus and official taxi pickups": "Melbourne Airport lists SkyBus connections to Southern Cross Station and other destinations. Confirm the terminal stop, current timetable and ticket. For taxis, use designated ranks and avoid unsolicited offers outside them; check the airport’s current pickup instructions."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "taxis",
+          "title": "Taxis",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "d6216178-20ec-5afb-b171-3740edf3758b"
+          ],
+          "fact_titles": [
+            "Sydney and Melbourne: official airport taxi pickups"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Sydney and Melbourne: official airport taxi pickups": "At Sydney Airport, follow the signs to taxi ranks outside the terminals; rideshare uses designated pickup areas. Melbourne Airport also identifies official taxi ranks and warns against accepting offers outside them. Confirm the destination and fare arrangement before leaving; use each airport’s current pickup instructions."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "overview",
+          "title": "Planning overview",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "493a7775-dd20-5a66-be14-9b8bc9ad2a25"
+          ],
+          "fact_titles": [
+            "Allow for long distances and local transport systems"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Allow for long distances and local transport systems": "Australian cities and regional destinations can be far apart."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "56d6a0c7-2774-52ac-b031-96cbed9ae77c",
+        "493a7775-dd20-5a66-be14-9b8bc9ad2a25",
+        "0f0b70d9-7407-5e98-aea9-8f3a454e9013",
+        "d6216178-20ec-5afb-b171-3740edf3758b"
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety",
+      "subcards": [
+        {
+          "id": "advisories",
+          "title": "Travel advisories",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "ccb8fe7f-497e-5476-8498-ee8a0b520b10"
+          ],
+          "fact_titles": [
+            "U.S. advisory and regional precautions"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "U.S. advisory and regional precautions": "The U.S. advisory is Level 1. Read the current country guidance and local warnings; a national advisory is not a guarantee of safety for every activity. Advisory checked November 5, 2026; recheck before departure."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "emergencies",
+          "title": "Emergency help",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "e44228ca-81a1-5f1c-8b3a-915c23f11192"
+          ],
+          "fact_titles": [
+            "Emergency help and U.S. assistance"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Emergency help and U.S. assistance": "For immediate police or ambulance help, call 000. Local services handle immediate emergencies; use the linked U.S. country page for current consular contacts."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "hazards",
+          "title": "Weather & natural hazards",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "da922804-1964-5543-9ee7-7bf729452758"
+          ],
+          "fact_titles": [
+            "Local hazards and warning services"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Local hazards and warning services": "Prepare for bushfires, heat and flood disruption. Tropical cyclones affect some regions. Check the relevant state and weather warnings for your actual route."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "solo",
+          "title": "Personal safety",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "218c46ee-1dea-5571-a6be-95d18e445548"
+          ],
+          "fact_titles": [
+            "Independent travel precautions"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Independent travel precautions": "Keep valuables secure and take extra care at night in busy tourist areas. For remote trips, prepare for delayed access to help."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "ccb8fe7f-497e-5476-8498-ee8a0b520b10",
+        "e44228ca-81a1-5f1c-8b3a-915c23f11192",
+        "da922804-1964-5543-9ee7-7bf729452758",
+        "218c46ee-1dea-5571-a6be-95d18e445548"
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Local culture",
+      "subcards": [
+        {
+          "id": "etiquette",
+          "title": "Etiquette",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "c58d5dad-0bdc-543d-ace1-16782bf50aea"
+          ],
+          "fact_titles": [
+            "Follow the local host’s cultural guidance"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Follow the local host’s cultural guidance": "Aboriginal and Torres Strait Islander communities have different cultural protocols."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "tipping",
+          "title": "Tipping",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "57093e46-e468-5cbc-9889-41ba52fef3fd"
+          ],
+          "fact_titles": [
+            "Tipping and service charges"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Tipping and service charges": "Tipping is a personal choice and is not expected at most venues. Tourism Australia describes tips for good service at some upmarket restaurants as customary."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "venue",
+          "title": "Venue rules",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "c58d5dad-0bdc-543d-ace1-16782bf50aea",
+            "383a10bc-46f8-5aa0-b287-46367b045d0b"
+          ],
+          "fact_titles": [
+            "Follow the local host’s cultural guidance",
+            "Venue-specific cultural rules"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Follow the local host’s cultural guidance": "Ask your host or guide before photographing people, artworks, or cultural sites, and respect places that are closed to visitors. Do not assume that permission at one place applies somewhere else. A locally led experience can help explain the protocols for that community; treat the host’s instructions as specific to that visit.",
+            "Venue-specific cultural rules": "Ask permission before photographing people or visiting restricted Indigenous communities and sacred places. Entry permits may be needed. Follow the relevant Traditional Owners’ and site instructions."
+          },
+          "display_titles": {}
+        },
+        {
+          "id": "laws",
+          "title": "Local laws",
+          "status": "supporting_information_found",
+          "fact_ids": [
+            "e70d3ba0-a274-5e4b-987c-2ab0e06180a4"
+          ],
+          "fact_titles": [
+            "Local legal and identification precautions"
+          ],
+          "coverage_note": "Published facts provide supporting information for this topic; the subcard does not claim to cover every detail.",
+          "research": [],
+          "excerpts": {
+            "Local legal and identification precautions": "Smoking and vaping rules vary by state and can change. Check official import and local rules before bringing vaping products."
+          },
+          "display_titles": {}
+        }
+      ],
+      "topic_fact_ids": [
+        "c58d5dad-0bdc-543d-ace1-16782bf50aea",
+        "57093e46-e468-5cbc-9889-41ba52fef3fd",
+        "383a10bc-46f8-5aa0-b287-46367b045d0b",
+        "e70d3ba0-a274-5e4b-987c-2ab0e06180a4"
+      ]
+    }
+  ]
+}
